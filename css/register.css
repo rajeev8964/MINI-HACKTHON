@@ -1,0 +1,16 @@
+.register-card { max-width: 560px; }
+.register-card fieldset { margin: 0; }
+.register-card .radio-list { display: grid; gap: 9px; color: var(--slate); font-size: .86rem; }
+.gender-group { padding: 0; border: 0; }
+.gender-group legend { margin-bottom: 10px; color: var(--indigo); font-size: .82rem; font-weight: 800; }
+.gender-group .radio-list { display: grid; gap: 9px; color: var(--slate); font-size: .86rem; }
+.auth-shell { min-height: 680px; display: grid; place-items: center; padding: 72px 0; background: radial-gradient(circle at 12% 18%, rgba(59,130,246,.12), transparent 30%), var(--surface); }
+.auth-card { width: min(100%, 480px); padding: 42px; border: 1px solid var(--line); border-radius: 18px; background: var(--white); box-shadow: var(--shadow); }
+.auth-card h1 { max-width: none; margin: 18px 0 10px; font-size: clamp(2.2rem, 5vw, 3rem); }
+.auth-card .subtitle { margin-bottom: 30px; }
+.auth-options { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 4px 0 24px; font-size: .82rem; }
+.remember { display: inline-flex; align-items: center; gap: 8px; color: var(--slate); }
+.remember input { width: 16px; height: 16px; accent-color: var(--blue); }
+.auth-switch { margin: 26px 0 0; text-align: center; font-size: .84rem; }
+.auth-switch a { color: var(--blue); font-weight: 700; }
+@media (max-width: 768px) { .auth-shell { min-height: 620px; padding: 48px 0; } .auth-card { padding: 30px 22px; } .auth-options { align-items: flex-start; flex-direction: column; gap: 10px; } }

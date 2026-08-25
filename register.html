@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create your SkillBridge Academy student account and start your journey toward a high-impact tech career.">
+  <title>Create Your Student Account | SkillBridge Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/buttons.css"><link rel="stylesheet" href="css/header.css"><link rel="stylesheet" href="css/footer.css">
+  
+  <link rel="stylesheet" href="css/register.css"><link rel="stylesheet" href="css/progress.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <nav class="progress-tracker" aria-label="Registration progress">
+      <ol class="progress-steps">
+        <li class="progress-step completed"><span class="step-marker" aria-hidden="true">1</span><span class="step-label">Select Track</span></li>
+        <li class="progress-step active" aria-current="step"><span class="step-marker" aria-hidden="true">2</span><span class="step-label">Account Details</span></li>
+        <li class="progress-step"><span class="step-marker" aria-hidden="true">3</span><span class="step-label">Verification</span></li>
+        <li class="progress-step"><span class="step-marker" aria-hidden="true">4</span><span class="step-label">Complete</span></li>
+      </ol>
+    </nav>
+    <section class="auth-shell" aria-labelledby="register-title">
+      <div class="container">
+        <div class="auth-card">
+          <span class="eyebrow">Start your journey</span>
+          <h1 id="register-title">Create Your Student Account</h1>
+          <p class="subtitle">Start your journey toward a high-impact tech career</p>
+          <form action="services.html" method="get">
+            <div class="form-group"><label class="floating-field" for="full-name"><input class="input" id="full-name" name="full_name" type="text" placeholder="Alex Morgan" autocomplete="name" required><span>Full Name</span></label></div>
+            <div class="form-group"><label class="floating-field" for="email"><input class="input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required><span>Email Address</span></label></div>
+            <div class="form-group"><label class="floating-field" for="phone"><input class="input" id="phone" name="phone" type="tel" placeholder="+1 (555) 123-4567" autocomplete="tel" required><span>Phone Number</span></label></div>
+            <div class="form-group"><label class="floating-field" for="password"><input class="input" id="password" name="password" type="password" placeholder="Create a password" autocomplete="new-password" required><span>Password</span></label></div>
+            <div class="form-group"><label class="floating-field" for="confirm-password"><input class="input" id="confirm-password" name="confirm_password" type="password" placeholder="Re-enter your password" autocomplete="new-password" required><span>Confirm Password</span></label></div>
+            <fieldset class="form-group gender-group"><legend>Gender</legend><div class="radio-list"><label class="choice"><input name="gender" type="radio" value="male"><span>Male</span></label><label class="choice"><input name="gender" type="radio" value="female"><span>Female</span></label><label class="choice"><input name="gender" type="radio" value="other"><span>Other</span></label><label class="choice"><input name="gender" type="radio" value="prefer-not-to-say"><span>Prefer not to say</span></label></div></fieldset>
+            <div class="form-group"><label class="floating-field" for="course-track"><select class="input" id="course-track" name="course_track" required><option value="" selected disabled>Select a course track</option><option>Full-Stack Web Development</option><option>Cybersecurity &amp; Ethical Hacking</option><option>Applied Machine Learning &amp; AI</option><option>Cloud Computing &amp; DevOps</option><option>UI/UX Design Systems</option><option>Data Structures &amp; Algorithms (C++)</option></select><span>Primary Course Track</span></label></div>
+            <label class="remember" for="terms" style="margin:22px 0;align-items:flex-start"><input id="terms" name="terms" type="checkbox" required><span>I agree to the <a href="legal.html#terms">Terms &amp; Conditions</a> and <a href="legal.html#privacy">Privacy Policy</a>.</span></label>
+            <button class="btn btn-primary btn-block btn-shimmer btn-ripple btn-arrow" type="submit">Complete Registration <span class="arrow" aria-hidden="true">→</span></button>
+          </form>
+          <p class="auth-switch">Already registered? <a href="login.html">Login here</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="script.js"></script>
+  <script>Promise.all([fetch('header.html').then((response) => response.text()), fetch('footer.html').then((response) => response.text())]).then(([headerMarkup, footerMarkup]) => { document.querySelector('#header').innerHTML = headerMarkup; document.querySelector('#footer').innerHTML = footerMarkup; const registerLink = document.querySelector('.nav-links a[href="register.html"]'); registerLink?.classList.add('active'); registerLink?.setAttribute('aria-current', 'page'); document.querySelectorAll('[data-year]').forEach((item) => { item.textContent = new Date().getFullYear(); }); });</script>
+</body>
+</html>

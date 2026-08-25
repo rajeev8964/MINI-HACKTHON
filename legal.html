@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read SkillBridge Academy privacy, terms, certificate verification, and refund policies.">
+  <title>Legal &amp; Policies | SkillBridge Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/buttons.css"><link rel="stylesheet" href="css/header.css"><link rel="stylesheet" href="css/footer.css">
+  
+  <link rel="stylesheet" href="css/legal.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section class="legal-shell" aria-labelledby="legal-title">
+      <div class="container">
+        <div class="legal-layout">
+          <nav class="legal-toc" aria-label="Legal policy sections"><h2>On this page</h2><ol><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms &amp; Conditions</a></li><li><a href="#certificates">Certificate Verification</a></li><li><a href="#refunds">Refund &amp; Cancellation</a></li></ol></nav>
+          <article class="legal-document">
+            <span class="eyebrow">The fine print</span>
+            <h1 id="legal-title">Legal &amp; Policies</h1>
+            <p class="lead">Clear expectations help good learning communities work well. These policies explain how SkillBridge Academy protects learners and delivers its programs.</p>
+            <section class="legal-section" id="privacy" aria-labelledby="privacy-title"><h2 id="privacy-title">1. Privacy Policy</h2><p>We collect the information needed to create your student account, deliver your course, provide support, and improve the SkillBridge experience. This may include your name, contact details, enrollment information, and learning activity.</p><h3>Data collection</h3><p>We use account and payment information only for enrollment, communication, support, security, and legally required records. We do not sell personal information.</p><h3>Student progress tracking</h3><p>We track course participation, project submissions, assessment results, and progress milestones so mentors can provide useful feedback and students can understand their growth.</p><h3>Cookie policy</h3><p>SkillBridge may use essential cookies to keep the site secure and remember session preferences. Optional analytics cookies help us understand site usage and can be managed through browser settings.</p></section>
+            <section class="legal-section" id="terms" aria-labelledby="terms-title"><h2 id="terms-title">2. Terms &amp; Conditions</h2><h3>Platform usage</h3><p>Use your account responsibly and provide accurate information. Accounts are personal, and you are responsible for keeping your login credentials secure.</p><h3>Code of conduct</h3><p>Students, mentors, and community members must communicate respectfully. Harassment, discrimination, threats, academic dishonesty, and disruptive conduct are not permitted.</p><h3>Non-distribution of course materials</h3><p>Course videos, lessons, code, templates, and other materials are licensed for your personal learning use. You may not copy, distribute, resell, publish, or share course materials outside the Academy without written permission.</p></section>
+            <section class="legal-section" id="certificates" aria-labelledby="certificates-title"><h2 id="certificates-title">3. Certificate Verification Policy</h2><p>Certificates recognize verified completion of a SkillBridge program. Eligibility requires both of the following:</p><ul><li>At least 80% completion of assigned projects and required coursework.</li><li>Successful completion of the final capstone review with the assigned mentor or review panel.</li></ul><p>Employers or institutions may verify certificates using the learner's certificate ID or the verification details provided by SkillBridge Academy.</p></section>
+            <section class="legal-section" id="refunds" aria-labelledby="refunds-title"><h2 id="refunds-title">4. Refund &amp; Cancellation Policy</h2><p>All bootcamps include a 7-day no-questions-asked refund period beginning on the date of purchase. Contact us within those seven days to request a full refund.</p><p>After the 7-day period, cancellations may be eligible for a future cohort transfer at SkillBridge Academy's discretion. Refund requests should be sent to <a href="mailto:hello@skillbridge.example">hello@skillbridge.example</a> with your enrollment email.</p></section>
+            <p class="legal-updated">Last updated August 21, 2026.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="script.js"></script>
+  <script>Promise.all([fetch('header.html').then((response) => response.text()), fetch('footer.html').then((response) => response.text())]).then(([headerMarkup, footerMarkup]) => { document.querySelector('#header').innerHTML = headerMarkup; document.querySelector('#footer').innerHTML = footerMarkup; document.querySelectorAll('[data-year]').forEach((item) => { item.textContent = new Date().getFullYear(); }); });</script>
+</body>
+</html>

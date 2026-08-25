@@ -1,0 +1,11 @@
+.checkout-shell { padding: 72px 0; background: var(--surface); }
+.checkout-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(360px, .95fr); gap: 28px; align-items: start; }
+.checkout-panel { padding: 30px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); box-shadow: 0 8px 25px rgba(30,27,75,.04); }
+.checkout-panel h1 { max-width: none; margin-bottom: 12px; font-size: clamp(2.2rem, 5vw, 3.4rem); }
+.order-table { min-width: 560px; }
+.order-table tfoot th, .order-table tfoot td { border-bottom: 0; }
+.order-table .total-row th, .order-table .total-row td { padding-top: 20px; border-top: 2px solid var(--line); color: var(--indigo); font-size: 1.05rem; font-weight: 800; }
+.coupon-form { display: flex; gap: 10px; margin-top: 24px; }
+.trust-badge { display: inline-flex; align-items: center; gap: 8px; margin: 6px 0 24px; padding: 8px 12px; border-radius: 8px; color: #065f46; background: #d1fae5; font-size: .78rem; font-weight: 800; }
+.payment-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.payment-note { margin: 18px 0 0; color: var(--slate); font-size: .78rem; text-align: center; }

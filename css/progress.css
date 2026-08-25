@@ -1,0 +1,17 @@
+.progress-tracker { width: 100%; margin: 0 auto 34px; }
+.progress-steps { display: grid; grid-template-columns: repeat(4, 1fr); padding: 0; margin: 0; list-style: none; }
+.progress-step { position: relative; display: grid; justify-items: center; min-width: 0; text-align: center; }
+.progress-step::after { position: absolute; top: 20px; left: calc(50% + 20px); width: calc(100% - 40px); height: 3px; background: #dbe3ef; content: ''; }
+.progress-step.completed::before { position: absolute; top: 20px; left: calc(50% + 20px); z-index: 1; width: calc(100% - 40px); height: 3px; background: linear-gradient(90deg, var(--mint), var(--blue), var(--mint)); background-size: 200% 100%; content: ''; animation: progress-line 2.4s linear infinite; }
+.step-marker { position: relative; z-index: 2; display: grid; width: 42px; height: 42px; place-items: center; border: 2px solid #cbd5e1; border-radius: 50%; color: var(--slate); background: var(--white); font-size: .86rem; font-weight: 850; transition: transform .25s ease, background .25s ease, border-color .25s ease; }
+.progress-step.completed .step-marker { border-color: var(--mint); color: var(--white); background: var(--mint); }
+.progress-step.active .step-marker { border-color: var(--blue); color: var(--white); background: var(--blue); }
+.progress-step.active .step-marker::after { position: absolute; inset: -7px; border: 2px solid rgba(59,130,246,.45); border-radius: 50%; content: ''; animation: active-ring 2s ease-out infinite; }
+.progress-step.completed:hover .step-marker, .progress-step.completed:focus-within .step-marker { transform: scale(1.12); }
+.step-label { max-width: 120px; margin-top: 11px; color: var(--slate); font-size: .72rem; font-weight: 700; line-height: 1.25; }
+.progress-step.active .step-label, .progress-step.completed .step-label { color: var(--indigo); }
+.progress-step:last-child::after, .progress-step:last-child::before { display: none; }
+@keyframes active-ring { 0% { transform: scale(.8); opacity: .9; } 70%,100% { transform: scale(1.25); opacity: 0; } }
+@keyframes progress-line { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .progress-step.completed::before, .progress-step.active .step-marker::after { animation: none; } .progress-step.completed:hover .step-marker, .progress-step.completed:focus-within .step-marker { transform: none; } }
+@media (max-width: 600px) { .progress-step::after, .progress-step.completed::before { left: calc(50% + 16px); width: calc(100% - 32px); } .step-marker { width: 34px; height: 34px; font-size: .76rem; } .progress-step::after, .progress-step.completed::before { top: 16px; } .step-label { max-width: 78px; font-size: .62rem; } }

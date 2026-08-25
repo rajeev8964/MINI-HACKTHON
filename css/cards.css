@@ -1,0 +1,21 @@
+.interactive-card { position: relative; isolation: isolate; will-change: transform; transform: translate3d(0,0,0); transition: transform .3s ease-out, box-shadow .3s ease-out, border-color .3s ease-out; }
+.interactive-card::before { position: absolute; z-index: -2; inset: -1px; border-radius: inherit; background: conic-gradient(from 180deg, transparent 0deg, rgba(59,130,246,.8) 95deg, rgba(16,185,129,.8) 190deg, transparent 285deg); content: ''; opacity: 0; transition: opacity .3s ease-out; }
+.interactive-card::after { position: absolute; z-index: -1; inset: 1px; border-radius: calc(var(--radius) - 1px); background: var(--white); content: ''; }
+.interactive-card:hover, .interactive-card:focus-within { transform: translate3d(0,-8px,0); border-color: #bfdbfe; box-shadow: 0 20px 36px rgba(59,130,246,.14), 0 12px 24px rgba(30,27,75,.12); }
+.interactive-card:hover::before, .interactive-card:focus-within::before { opacity: 1; animation: card-border-rotate 3s linear infinite; }
+.card-media { position: relative; overflow: hidden; border-radius: 10px; }
+.card-media::after { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(30,27,75,.72), rgba(59,130,246,.12) 48%, rgba(16,185,129,.7)); content: ''; opacity: 0; transition: opacity .3s ease-out; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; will-change: transform; transition: transform .3s ease-out, filter .3s ease-out; }
+.interactive-card:hover .card-media::after, .interactive-card:focus-within .card-media::after { opacity: .78; }
+.interactive-card:hover .card-media img, .interactive-card:focus-within .card-media img { transform: scale(1.06); filter: saturate(1.1) brightness(.86); }
+.interactive-card .badge, .interactive-card .course-price { will-change: transform; transition: transform .3s ease-out, color .3s ease-out, background-color .3s ease-out; }
+.interactive-card:hover .badge, .interactive-card:focus-within .badge { color: #064e3b; background: #a7f3d0; transform: scale(1.05); }
+.interactive-card:hover .course-price, .interactive-card:focus-within .course-price { color: var(--blue); transform: scale(1.04); }
+@keyframes card-border-rotate { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .interactive-card, .interactive-card::before, .card-media::after, .card-media img, .interactive-card .badge, .interactive-card .course-price { animation: none; transition: none; } .interactive-card:hover, .interactive-card:focus-within { transform: none; } }
+.card { position: relative; isolation: isolate; will-change: transform; transition: transform .3s ease-out, box-shadow .3s ease-out, border-color .3s ease-out; }
+.card:hover, .card:focus-within { transform: translate3d(0,-8px,0); border-color: #bfdbfe; box-shadow: 0 20px 36px rgba(59,130,246,.14), 0 12px 24px rgba(30,27,75,.12); }
+.card > img { will-change: transform; transition: transform .3s ease-out, filter .3s ease-out; }
+.card:hover > img, .card:focus-within > img { transform: scale(1.06); filter: saturate(1.1) brightness(.86); }
+.card:hover > .badge, .card:focus-within > .badge { color: #064e3b; background: #a7f3d0; transform: scale(1.05); }
+@media (prefers-reduced-motion: reduce) { .card, .card > img, .card .badge { animation: none; transition: none; } .card:hover, .card:focus-within { transform: none; } }

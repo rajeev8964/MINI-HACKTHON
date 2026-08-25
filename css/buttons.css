@@ -1,0 +1,16 @@
+.btn-shimmer, .btn-neon, .btn-slide, .btn-arrow, .btn-ripple { position: relative; isolation: isolate; overflow: hidden; transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s cubic-bezier(.2,.8,.2,1), color .35s ease, background-color .35s ease; }
+.btn-shimmer::before { position: absolute; inset: 0; z-index: -1; width: 38%; background: linear-gradient(105deg, transparent, rgba(255,255,255,.75), transparent); content: ''; transform: translateX(-180%) skewX(-20deg); transition: transform .55s cubic-bezier(.2,.8,.2,1); }
+.btn-shimmer:hover::before, .btn-shimmer:focus-visible::before { transform: translateX(390%) skewX(-20deg); }
+.btn-neon:hover, .btn-neon:focus-visible { animation: neon-pulse 1.8s ease-in-out infinite; box-shadow: 0 0 12px rgba(59,130,246,.8), 0 0 32px rgba(59,130,246,.48), 0 10px 25px rgba(30,27,75,.18); }
+.btn-slide { overflow: hidden; border-color: var(--blue); color: var(--blue); background: transparent; }
+.btn-slide::before { position: absolute; inset: 0; z-index: -1; background: var(--blue); content: ''; transform: translateX(-101%); transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+.btn-slide:hover, .btn-slide:focus-visible { color: var(--white); }
+.btn-slide:hover::before, .btn-slide:focus-visible::before { transform: translateX(0); }
+.btn-arrow .arrow { display: inline-block; transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+.btn-arrow:hover .arrow, .btn-arrow:focus-visible .arrow { transform: translate3d(4px,0,0) scale(1.15); }
+.btn-ripple::after { position: absolute; inset: 50% auto auto 50%; z-index: -1; width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.35); content: ''; opacity: 0; transform: translate(-50%,-50%) scale(0); }
+.btn-ripple:active::after { opacity: 1; transform: translate(-50%,-50%) scale(18); transition: transform .45s ease, opacity .45s ease; }
+.btn-shimmer:active, .btn-neon:active, .btn-slide:active, .btn-arrow:active, .btn-ripple:active { transform: scale(.97); }
+.btn-shimmer:focus-visible, .btn-neon:focus-visible, .btn-slide:focus-visible, .btn-arrow:focus-visible, .btn-ripple:focus-visible { outline: 3px solid rgba(59,130,246,.42); outline-offset: 3px; }
+@keyframes neon-pulse { 0%,100% { filter: brightness(1); } 50% { filter: brightness(1.16); } }
+@media (prefers-reduced-motion: reduce) { .btn-shimmer, .btn-neon, .btn-slide, .btn-arrow, .btn-ripple { animation: none; transition: none; } .btn-neon:hover, .btn-neon:focus-visible { animation: none; } .btn-shimmer::before, .btn-slide::before, .btn-ripple::after { transition: none; } }

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Complete your SkillBridge Academy enrollment with a secure checkout simulation.">
+  <title>Payment &amp; Checkout | SkillBridge Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/buttons.css"><link rel="stylesheet" href="css/header.css"><link rel="stylesheet" href="css/footer.css">
+  
+  <link rel="stylesheet" href="css/payment.css"><link rel="stylesheet" href="css/progress.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <nav class="progress-tracker" aria-label="Checkout progress">
+      <ol class="progress-steps">
+        <li class="progress-step completed"><span class="step-marker" aria-hidden="true">1</span><span class="step-label">Select Track</span></li>
+        <li class="progress-step completed"><span class="step-marker" aria-hidden="true">2</span><span class="step-label">Account Details</span></li>
+        <li class="progress-step active" aria-current="step"><span class="step-marker" aria-hidden="true">3</span><span class="step-label">Verification</span></li>
+        <li class="progress-step"><span class="step-marker" aria-hidden="true">4</span><span class="step-label">Complete</span></li>
+      </ol>
+    </nav>
+    <section class="checkout-shell" aria-labelledby="checkout-title">
+      <div class="container">
+        <div class="checkout-grid">
+          <section class="checkout-panel" aria-labelledby="checkout-title">
+            <span class="eyebrow">Enrollment checkout</span>
+            <h1 id="checkout-title">Start learning today.</h1>
+            <p class="lead">Review your program and complete the secure checkout simulation.</p>
+            <div class="table-wrap">
+              <table class="order-table">
+                <caption style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Order summary</caption>
+                <thead><tr><th scope="col">Program</th><th scope="col">Duration</th><th scope="col">Price</th></tr></thead>
+                <tbody><tr><td>Cybersecurity &amp; Ethical Hacking Essentials</td><td>14 Weeks</td><td>₹5,499</td></tr></tbody>
+                <tfoot><tr><th scope="row" colspan="2">Subtotal</th><td>₹5,499</td></tr><tr><th scope="row" colspan="2">Tax/GST (18%)</th><td>₹989</td></tr><tr class="total-row"><th scope="row" colspan="2">Total</th><td>₹6,488</td></tr></tfoot>
+              </table>
+            </div>
+            <form class="coupon-form" action="#" method="get"><label class="visually-hidden" for="coupon">Coupon Code</label><input class="input" id="coupon" name="coupon" type="text" placeholder="Coupon Code" autocomplete="off"><button class="btn btn-outline" type="submit">Apply</button></form>
+          </section>
+
+          <section class="checkout-panel" aria-labelledby="payment-title">
+            <h2 id="payment-title">Payment details</h2>
+            <div class="trust-badge"><span aria-hidden="true">🔒</span> 256-bit SSL Secure Checkout</div>
+            <form action="#" method="post">
+              <div class="form-group"><label class="floating-field" for="cardholder-name"><input class="input" id="cardholder-name" name="cardholder_name" type="text" placeholder="Name on card" autocomplete="cc-name" required><span>Cardholder Name</span></label></div>
+              <div class="form-group"><label class="floating-field" for="card-number"><input class="input" id="card-number" name="card_number" type="text" inputmode="numeric" placeholder="4242 4242 4242 4242" autocomplete="cc-number" required><span>Card Number</span></label></div>
+              <div class="payment-row"><div class="form-group"><label class="floating-field" for="expiry-date"><input class="input" id="expiry-date" name="expiry_date" type="text" inputmode="numeric" placeholder="MM/YY" autocomplete="cc-exp" required><span>Expiry Date</span></label></div><div class="form-group"><label class="floating-field" for="cvv"><input class="input" id="cvv" name="cvv" type="password" inputmode="numeric" maxlength="3" placeholder="123" autocomplete="cc-csc" required><span>CVV</span></label></div></div>
+              <button class="btn btn-primary btn-block btn-neon btn-ripple" type="submit"><span aria-hidden="true">🔒</span> Pay ₹6,488 &amp; Start Learning</button>
+            </form>
+            <p class="payment-note">This is a secure simulation page. No real transactions occur.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="script.js"></script>
+  <script>Promise.all([fetch('header.html').then((response) => response.text()), fetch('footer.html').then((response) => response.text())]).then(([headerMarkup, footerMarkup]) => { document.querySelector('#header').innerHTML = headerMarkup; document.querySelector('#footer').innerHTML = footerMarkup; document.querySelectorAll('[data-year]').forEach((item) => { item.textContent = new Date().getFullYear(); }); });</script>
+</body>
+</html>

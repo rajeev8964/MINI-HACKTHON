@@ -1,0 +1,10 @@
+.site-footer { padding: 64px 0 28px; color: #cbd5e1; background: var(--indigo); }
+.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 40px; padding-bottom: 44px; }
+.site-footer .brand { margin-bottom: 16px; color: var(--white); }
+.site-footer p { max-width: 280px; color: #a5b4c7; font-size: .9rem; }
+.site-footer h4 { color: var(--white); font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
+.footer-links { display: grid; gap: 10px; color: #a5b4c7; font-size: .88rem; }
+.footer-links a:hover { color: var(--white); }
+.socials { display: flex; gap: 10px; margin-top: 18px; }
+.socials a { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; font-size: .75rem; font-weight: 800; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.12); color: #94a3b8; font-size: .78rem; }
